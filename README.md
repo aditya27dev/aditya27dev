@@ -15,9 +15,8 @@
 I write TypeScript by day, argue with LLMs by night, and somehow both end up in production. 🚀
 
 Full-stack engineer who has spent years making AWS serverless infrastructure do things it
-probably was not designed for. Event-driven architecture with Lambda, EventBridge, and SQS.
-Infrastructure as code with SST and AWS CDK. Observability with Datadog because "it works on
-my machine" is not a monitoring strategy. 📊
+probably was not designed for. Infrastructure as code with SST, AWS CDK, and Pulumi.
+Observability with Datadog because "it works on my machine" is not a monitoring strategy. 📊
 
 Currently deep in AI engineering territory. Building RAG pipelines, real-time streaming UIs,
 and agentic workflows. Also spent time telling Claude Code exactly what it is and is not allowed
@@ -39,7 +38,16 @@ I use it every day. It scans receipts and bank statements, runs them through a R
 and tells me I spend too much on coffee with the confidence of a financial advisor.
 
 - Live: [ai-receipt-reader.vercel.app](https://ai-receipt-reader.vercel.app)
-- Stack: Next.js · Python · Claude · OpenAI · ChromaDB · Vercel
+- Stack: Next.js · TypeScript · Hono · Claude · OpenAI · ChromaDB · Vercel
+
+**BudgetTracker** - an iOS-first receipt and bank transaction tracker, because spreadsheets
+were never going to cut it. 📱
+
+Full monorepo with Hono, Drizzle, and Better Auth. LangGraph handles receipt extraction, and
+it connects to real UK bank data through TrueLayer's Open Banking API.
+
+- Repo: [github.com/aditya27dev/BudgetTracker](https://github.com/aditya27dev/BudgetTracker)
+- Stack: Expo · React Native · Hono · PostgreSQL · LangGraph · TrueLayer
 
 ---
 
@@ -49,13 +57,14 @@ and tells me I spend too much on coffee with the confidence of a financial advis
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 
@@ -65,12 +74,17 @@ and tells me I spend too much on coffee with the confidence of a financial advis
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SST](https://img.shields.io/badge/SST-E27152?style=flat-square&logoColor=white)
+![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=flat-square&logo=pulumi&logoColor=white)
 
 **AI and LLM**
 
 ![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logoColor=white)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logoColor=white)
 
 **Observability and DevOps**
 
