@@ -94,15 +94,6 @@ it connects to real UK bank data through TrueLayer's Open Banking API.
 
 ---
 
-### GitHub stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aditya27dev&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya27dev&layout=compact&theme=github_dark&hide_border=true" height="150"/>
-</div>
-
----
-
 <div align="center">
   <p>Always happy to connect with engineers and teams building things worth building.</p>
   <a href="https://adityabatradev.vercel.app">adityabatradev.vercel.app</a>
