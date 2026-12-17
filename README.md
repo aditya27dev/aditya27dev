@@ -48,4 +48,4 @@ A Chrome extension that shows UK job seekers whether an employer is a licensed v
 
 ## Find me
 
-🌐 [adityabatra.dev](https://adityabatra.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/aditya-batra/)
+🌐 [adityabatra.dev](https://adityabatra.dev/?utm_source=github&utm_medium=profile) · 💼 [LinkedIn](https://www.linkedin.com/in/aditya-batra/)
